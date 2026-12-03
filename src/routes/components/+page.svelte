@@ -243,15 +243,15 @@
       />
     </div>
     <div class="row">
-      <button type="button" class="demo" onclick={() => toasts.push('info', 'Info toast')}
-        >Fire info</button
-      >
-      <button type="button" class="demo" onclick={() => toasts.push('positive', 'Positive toast')}
-        >Fire positive</button
-      >
-      <button type="button" class="demo" onclick={() => toasts.push('critical', 'Critical toast')}
-        >Fire critical</button
-      >
+      <button type="button" class="demo" onclick={() => toasts.push('info', 'Info toast')}>
+        Fire info
+      </button>
+      <button type="button" class="demo" onclick={() => toasts.push('positive', 'Positive toast')}>
+        Fire positive
+      </button>
+      <button type="button" class="demo" onclick={() => toasts.push('critical', 'Critical toast')}>
+        Fire critical
+      </button>
     </div>
   </section>
 </div>

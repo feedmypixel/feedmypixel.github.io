@@ -53,9 +53,9 @@
         <nav aria-label="In this story">
           <p class="nav-label">In this story</p>
           {#each sections as section (section.id)}
-            <a href="#{section.id}" aria-current={current === section.id ? 'true' : undefined}
-              >{section.label}</a
-            >
+            <a href="#{section.id}" aria-current={current === section.id ? 'true' : undefined}>
+              {section.label}
+            </a>
           {/each}
         </nav>
 

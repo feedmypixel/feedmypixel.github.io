@@ -26,8 +26,9 @@
         <ExternalLink href="https://www.typescriptlang.org">TypeScript</ExternalLink>,
         <ExternalLink
           href="https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3"
-          >Manifest V3</ExternalLink
         >
+          Manifest V3
+        </ExternalLink>
       </dd>
     </div>
     <div>
@@ -78,9 +79,9 @@
     <ExternalLink href="https://www.typescriptlang.org">TypeScript</ExternalLink>,
     <ExternalLink href="https://vite.dev">Vite</ExternalLink> and the
     <ExternalLink href="https://crxjs.dev">crxjs</ExternalLink> plugin on
-    <ExternalLink href="https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3"
-      >Manifest V3</ExternalLink
-    >, with Chrome and Firefox from one codebase
+    <ExternalLink href="https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3">
+      Manifest V3
+    </ExternalLink>, with Chrome and Firefox from one codebase
   </p>
 
   <div class="framed">
@@ -103,13 +104,16 @@
   <HeadingLink level={3} size="xl" id="claude" text="Built with Claude" />
   <p>
     Requirements first, a task list with <ExternalLink
-      href="https://github.com/snarktank/ai-dev-tasks">ai-dev-tasks</ExternalLink
-    >, a design pass in <ExternalLink href="https://claude.ai/design">Claude Design</ExternalLink>,
-    then the build in <ExternalLink href="https://claude.com/product/claude-code"
-      >Claude Code</ExternalLink
-    > with <ExternalLink href="https://github.com/feedmypixel/principles"
-      >my own skills</ExternalLink
+      href="https://github.com/snarktank/ai-dev-tasks"
     >
+      ai-dev-tasks
+    </ExternalLink>, a design pass in <ExternalLink href="https://claude.ai/design">
+      Claude Design
+    </ExternalLink>, then the build in <ExternalLink href="https://claude.com/product/claude-code">
+      Claude Code
+    </ExternalLink> with <ExternalLink href="https://github.com/feedmypixel/principles">
+      my own skills
+    </ExternalLink>
   </p>
 
   <HeadingLink level={3} size="xl" id="try" text="Try it" />
