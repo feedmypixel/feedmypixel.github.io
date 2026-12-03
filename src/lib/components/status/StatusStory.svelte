@@ -95,10 +95,10 @@
     handoff I'm happy with usually takes a few tweaks in CD.
     <ExternalLink href="https://claude.com/product/claude-code">Claude Code</ExternalLink> (CC) then builds
     it with
-    <ExternalLink href="https://github.com/feedmypixel/principles"
-      >my own skills for design to code and for principles</ExternalLink
-    >, so there are rules for how things are built and a way for CC to know the build matches the
-    design.
+    <ExternalLink href="https://github.com/feedmypixel/principles">
+      my own skills for design to code and for principles
+    </ExternalLink>, so there are rules for how things are built and a way for CC to know the build
+    matches the design.
   </p>
   <p>Claude is great when:</p>
   <ul>

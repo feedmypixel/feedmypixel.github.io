@@ -77,9 +77,9 @@
   <HeadingLink size="lg" text="Data retention and deletion" />
   <p>
     Your data stays on your device until you remove it. You can delete a token or account from the
-    extension's options at any time and <strong
-      >uninstalling Pipes clears all of its stored data</strong
-    >.
+    extension's options at any time and <strong>
+      uninstalling Pipes clears all of its stored data
+    </strong>.
   </p>
 
   <HeadingLink size="lg" text="Changes to this policy" />

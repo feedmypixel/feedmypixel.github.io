@@ -2,9 +2,9 @@
   let { size = 'default' }: { size?: 'default' | 'large' } = $props()
 </script>
 
-<span class="mark" class:large={size === 'large'} aria-hidden="true"
-  ><span></span><span></span></span
->
+<span class="mark" class:large={size === 'large'} aria-hidden="true">
+  <span></span><span></span>
+</span>
 
 <style>
   .mark {

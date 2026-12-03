@@ -87,9 +87,9 @@
   >
     <p id="consent-copy" class="copy">
       Can I use Google Analytics cookies to see what gets read?
-      <ExternalLink href="https://policies.google.com/privacy"
-        >How Google uses your data</ExternalLink
-      >
+      <ExternalLink href="https://policies.google.com/privacy">
+        How Google uses your data
+      </ExternalLink>
     </p>
     <div class="actions">
       <Button variant="ghost" onclick={() => decide(false)}>Decline</Button>

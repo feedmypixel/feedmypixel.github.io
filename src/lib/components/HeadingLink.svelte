@@ -27,9 +27,9 @@
 </script>
 
 <svelte:element this={`h${level}`} {id} class="title size-{size}" aria-labelledby="{id}-text">
-  <span id="{id}-text">{text}</span><span class="link"
-    ><a class="anchor" href="#{id}" aria-label="Copy link to {text}" onclick={copyLink}
-      ><svg
+  <span id="{id}-text">{text}</span><span class="link">
+    <a class="anchor" href="#{id}" aria-label="Copy link to {text}" onclick={copyLink}>
+      <svg
         viewBox="0 0 16 16"
         fill="none"
         stroke="currentColor"
@@ -40,9 +40,9 @@
       >
         <path d="M6.5 9.5a3 3 0 0 0 4.24 0l2.12-2.12a3 3 0 0 0-4.24-4.24l-.7.7" />
         <path d="M9.5 6.5a3 3 0 0 0-4.24 0L3.14 8.62a3 3 0 0 0 4.24 4.24l.7-.7" />
-      </svg></a
-    ><CopiedNote shown={copier.copied} /></span
-  >
+      </svg>
+    </a><CopiedNote shown={copier.copied} />
+  </span>
 </svelte:element>
 
 <style>
