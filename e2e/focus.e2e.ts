@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { appHasStarted } from './fixtures/visitor.ts'
 
 const banner = (page: Page) => page.getByRole('dialog', { name: 'Cookie consent' })
 
@@ -56,6 +57,7 @@ test('after a mobile menu link the next Tab lands inside that section', async ({
 test('the toast close button focus ring stands out in both themes', async ({ page }) => {
   await rememberConsent(page)
   await page.goto('/')
+  await appHasStarted(page)
   const themeToggle = page.getByRole('button', { name: 'Switch colour theme' })
 
   for (const theme of ['dark', 'light']) {
