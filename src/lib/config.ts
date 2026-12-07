@@ -7,8 +7,9 @@ export const gitHubUrl = 'https://github.com/feedmypixel'
 export const cvFileName = 'BenChidgeyCV.pdf'
 
 export const pipesChromeUrl =
-  'https://chromewebstore.google.com/detail/pipes-watch-your-cicd-pip/aoijidjpiiphnblbeddcmmfkbdildnpl'
-export const pipesFirefoxUrl = 'https://addons.mozilla.org/firefox/addon/pipes/'
+  'https://chromewebstore.google.com/detail/pipes-watch-your-cicd-pip/aoijidjpiiphnblbeddcmmfkbdildnpl?utm_source=feedmypixel'
+export const pipesFirefoxUrl =
+  'https://addons.mozilla.org/firefox/addon/pipes/?utm_source=feedmypixel'
 export const pipesSourceUrl = 'https://github.com/feedmypixel/pipes'
 export const pipesShareImage = { url: `${siteUrl}/pipes/og-image.png`, width: 1400, height: 560 }
 
