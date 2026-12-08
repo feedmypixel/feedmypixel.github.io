@@ -60,12 +60,14 @@
 
   <HeadingLink level={3} size="xl" id="why" text="Why I built it" />
   <p>
-    At my current gig we use <ExternalLink href="https://about.gitlab.com">GitLab</ExternalLink>
-    and for my own work I use <ExternalLink href="https://github.com">GitHub</ExternalLink>. I have
-    multiple repositories on both and I wanted a simple way to see what state my pull requests (PRs)
-    and merge requests (MRs) are in. I also wanted to be able to see my teammates work and get
-    alerted when main fails. Add this to a team and it becomes a very simple way to see what's going
-    on with your work.
+    I use <ExternalLink href="https://about.gitlab.com">GitLab</ExternalLink> at work and
+    <ExternalLink href="https://github.com">GitHub</ExternalLink> for my own projects. GitHub shows me
+    GitHub and GitLab shows me GitLab. I wanted one place to keep an eye on both.
+  </p>
+  <p>
+    So that's Pipes: one eye on all your CI. Add as many GitHub and GitLab repos as you like and see
+    how main, your pull requests (PRs) and your merge requests (MRs) are doing. You can see your
+    teammates work too and get alerted when main fails and who broke it.
   </p>
 
   <HeadingLink level={3} size="xl" id="how" text="How it's built" />
@@ -82,6 +84,11 @@
     <ExternalLink href="https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3">
       Manifest V3
     </ExternalLink>, with Chrome and Firefox from one codebase
+  </p>
+  <p>
+    The tricky part was keeping watch. Chrome stops an extension's background code after about 30
+    seconds if it has nothing to do. So Pipes saves what it knows, sets an alarm and wakes up to
+    check again.
   </p>
 
   <div class="framed">
@@ -121,6 +128,7 @@
     I use it daily. It's incredibly useful, especially when working with multiple repositories and
     multiple developers.
   </p>
+  <p>There's no server and no tracking. Your tokens stay in your browser.</p>
   <div class="actions">
     <Button variant="solid" external href={pipesChromeUrl}>Chrome Web Store</Button>
     <Button variant="ghost" external href={pipesFirefoxUrl}>Firefox Add-ons</Button>

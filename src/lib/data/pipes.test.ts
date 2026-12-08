@@ -5,6 +5,6 @@ test('screenshot alt text keeps brand names capitalised', () => {
     'Pipes: status from your toolbar',
     'Pipes: every repo in a side panel',
     'Pipes: connect GitHub and GitLab',
-    'Pipes: loud the moment it breaks'
+    'Pipes: shouts the moment it breaks'
   ])
 })

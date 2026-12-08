@@ -4,6 +4,6 @@
   import ScreenshotCarousel from '../ScreenshotCarousel.svelte'
 </script>
 
-<ProductScreenshots heading="A popup for a glance, a side panel to keep open" {story}>
+<ProductScreenshots heading="A popup for a glance, a side panel to pin open" {story}>
   <ScreenshotCarousel {slides} label="Pipes screenshots" />
 </ProductScreenshots>
