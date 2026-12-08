@@ -10,7 +10,7 @@
 <ProductHero
   name="Pipes"
   {pitch}
-  lead="Watches the repos you choose across GitHub Actions and GitLab CI/CD. A badge in your toolbar, a popup for a glance and a side panel to keep open."
+  lead="Watches the repos you choose across GitHub Actions and GitLab CI/CD. A badge in your toolbar, a popup to have a glance and a side panel you can pin open"
 >
   {#snippet actions()}
     <Button variant="solid" size="large" external href={pipesChromeUrl}>Chrome Web Store</Button>

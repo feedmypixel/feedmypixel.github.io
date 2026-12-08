@@ -17,7 +17,7 @@ Marks & Spencer, Wayfair, Pret A Manger and Deutsche Telekom.
   PostgreSQL api. The iPhone and Android apps are Capacitor shells around the live site. No ads and
   no tracking. Live at [status.me](https://status.me), on the App Store and on Google Play.
 - [Pipes](https://feedmypixel.com/pipes): CI/CD pipeline monitoring as a browser extension.
-  Watches GitHub Actions and GitLab CI/CD and goes loud the moment a default branch breaks. Fully
+  Watches GitHub Actions and GitLab CI/CD and shouts the moment a default branch breaks. Fully
   client-side - no server, no tracking. Published on the Chrome Web Store and Firefox Add-ons.
   [Source on GitHub](https://github.com/feedmypixel/pipes).
 

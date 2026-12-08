@@ -8,7 +8,7 @@
 
 <Seo
   title="Pipes - CI/CD pipeline monitoring in your browser | feedMyPixel"
-  description="Pipes: CI/CD pipeline monitoring that lives in your browser and goes loud the moment a default branch breaks. How and why Ben Chidgey built it with Svelte 5, Manifest V3 and Claude."
+  description="Pipes: CI/CD pipeline monitoring that lives in your browser and shouts the moment a default branch breaks. How and why Ben Chidgey built it with Svelte 5, Manifest V3 and Claude."
   path="/pipes"
   image={pipesShareImage}
   imageAlt="Pipes - main broke? you'll know."

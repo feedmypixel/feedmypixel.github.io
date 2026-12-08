@@ -25,9 +25,9 @@ test('contents links match one heading per section', () => {
 test('uses the edited copy in why I built it and how it is built', () => {
   render(PipesStory)
   const text = document.body.textContent?.replace(/\s+/g, ' ')
-  expect(text).toContain('my pull requests (PRs) and merge requests (MRs) are in')
+  expect(text).toContain('I wanted one place to keep an eye on both.')
   expect(text).toContain(
-    "Add this to a team and it becomes a very simple way to see what's going on with your work."
+    'You can see your teammates work too and get alerted when main fails and who broke it.'
   )
   expect(text).toContain(
     "The browser is where I am a lot when I'm making applications, so something on the side that I can easily read out of the corner of my eye felt ideal."
