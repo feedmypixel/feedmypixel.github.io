@@ -88,9 +88,10 @@
 
   <HeadingLink level={3} size="xl" id="claude" text="Built with Claude" />
   <p>
-    I start with detailed requirements, written like architecture decision records (ADRs). From
-    those <ExternalLink href="https://github.com/snarktank/ai-dev-tasks">ai-dev-tasks</ExternalLink> makes
-    a product requirements document (PRD) and a task list. Then I write briefs for
+    I start with detailed requirements, a recon in plan mode written as architecture decision
+    records (ADRs). From these <ExternalLink href="https://github.com/snarktank/ai-dev-tasks">
+      ai-dev-tasks
+    </ExternalLink> makes a product requirements document (PRD) and a task list. Then I write briefs for
     <ExternalLink href="https://claude.ai/design">Claude Design</ExternalLink> (CD to its friends). A
     handoff I'm happy with usually takes a few tweaks in CD.
     <ExternalLink href="https://claude.com/product/claude-code">Claude Code</ExternalLink> (CC) then builds
@@ -120,7 +121,7 @@
     I steered all the way: writing the ADRs and PRDs and teaching it how to build through skills and
     context. Then I checked what was built by looking it over, making sure it's done correctly and
     iterating and teaching if it's not. The final polish came from using the flows as a user would.
-    That's where the tweaks come from that make it work as a whole.
+    That's where the tweaks came from that solidified the app and make it work as a whole.
   </p>
   <p class="tip">
     My tip: pay attention. If you don't tell the robots how to behave and then check how they
